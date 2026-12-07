@@ -1,5 +1,28 @@
 | 名称 | 日期 | 路线 | 机构 | 状态 |
 |---|---|---|---|---|
+| [StereoViT: Stereo Vision Transformer for Robust Robot Manipulation](https://arxiv.org/abs/2612.07985) | 2026-12-04 | R2, R11 | 待核验 | 分类需复核 |
+| [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](https://arxiv.org/abs/2612.07980) | 2026-12-04 | R4, R6, R7 | Adobe Research / University of Wisconsin–Madison | 自动整理 |
+| [A Simple World Action Model](https://arxiv.org/abs/2612.07966) | 2026-12-04 | R4 | UCSD | 自动整理 |
+| [Denoising Predictive Coding: End-to-End Generative World Models](https://arxiv.org/abs/2612.07941) | 2026-12-04 | R4, R10 | 待核验 | 自动整理 |
+| [TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation](https://arxiv.org/abs/2612.07906) | 2026-12-04 |  | 待核验 | 分类需复核 |
+| [LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation](https://arxiv.org/abs/2612.07734) | 2026-12-04 | R2 | 待核验 | 分类需复核 |
+| [AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models](https://arxiv.org/abs/2612.07450) | 2026-12-04 | R8, R9, R7 | 待核验 | 分类需复核 |
+| [STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning](https://arxiv.org/abs/2612.07222) | 2026-12-04 | R7 | 待核验 | 分类需复核 |
+| [CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving](https://arxiv.org/abs/2612.07204) | 2026-12-04 | R4 | 哈尔滨工业大学 / 2 Chongqing Research Institute of HIT, Chongqing, China 3 Chongqing Changan Automobile Co., Ltd., Chongqing, China | 自动整理 |
+| [MaD-WAM: Unified Masked Discrete World-Action Modeling](https://arxiv.org/abs/2612.07090) | 2026-12-04 | R4, R11 | Stanford | 自动整理 |
+| [Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning](https://arxiv.org/abs/2612.07087) | 2026-12-04 | R4 | 待核验 | 分类需复核 |
+| [SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders](https://arxiv.org/abs/2612.07034) | 2026-12-04 | R11, R7 | 待核验 | 分类需复核 |
+| [Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models](https://arxiv.org/abs/2612.07033) | 2026-12-04 | R6, R7 | 待核验 | 分类需复核 |
+| [EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model](https://arxiv.org/abs/2612.07016) | 2026-12-04 | R7, R4, R2, R10 | 上海交通大学 / 香港大学 / NeoWa Robotics, Shanghai, China. | 自动整理 |
+| [From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies](https://arxiv.org/abs/2612.07000) | 2026-12-04 |  | 待核验 | 分类需复核 |
+| [TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection](https://arxiv.org/abs/2612.06941) | 2026-12-04 | R2 | 待核验 | 分类需复核 |
+| [Clutch: Reasoning by Consequence with Selective Chain-of-Thought for Driving VLAs](https://arxiv.org/abs/2612.06901) | 2026-12-04 |  | 待核验 | 分类需复核 |
+| [SpecMotion: Toward Open-Ended Robot Motion Control](https://arxiv.org/abs/2612.06860) | 2026-12-04 | R3, R4 | 待核验 | 分类需复核 |
+| [CoRGI: Collision-Aware VLA Replanning via Adaptive Guidance and Tail-to-Latent Initialization](https://arxiv.org/abs/2612.06850) | 2026-12-04 |  | 待核验 | 分类需复核 |
+| [$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](https://arxiv.org/abs/2612.06836) | 2026-12-04 | R4 | 中国科学技术大学 / five-ages | 自动整理 |
+| [GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models](https://arxiv.org/abs/2612.06802) | 2026-12-04 | R2 | Xiamen University | 自动整理 |
+| [DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation](https://arxiv.org/abs/2612.06747) | 2026-12-04 | R3 | 香港科技大学 | 自动整理 |
+| [GazeWAM: Intent-Aware Egocentric World Action Models](https://arxiv.org/abs/2612.06653) | 2026-12-04 | R4 | Georgia Tech | 自动整理 |
 | [System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots](https://arxiv.org/abs/2612.04953) | 2026-12-03 |  | University of Michigan , Ann Arbor , MI , United States | 分类需复核 |
 | [PingParty: Real-Time Coordination of Embodied Agent Teams](https://arxiv.org/abs/2612.04935) | 2026-12-03 | R11 | 上海交通大学 / 中国科学技术大学 | 分类需复核 |
 | [Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA](https://arxiv.org/abs/2612.04922) | 2026-12-03 | R1, R6 | 清华大学 / National College for Excellent Engineers, Beihang University / School of Electronic and Information Engineering, Beihang University / School of Information, Renmin University of China / DiDi / State Key Laboratory of Media Convergence and CommunicationCommunication University of China / Beihang University Hangzhou Innovation Research Institute }, Beihang University | 自动整理 |
@@ -50,6 +73,10 @@
 | [JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models](https://arxiv.org/abs/2612.05108) | 2026-12-03 |  | Shandong University | 分类需复核 |
 | [PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision](https://arxiv.org/abs/2612.05027) | 2026-12-03 | R2, R4, R7 | Hokkaido University, Sapporo, Japan | 自动整理 |
 | [Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents](https://arxiv.org/abs/2612.05002) | 2026-12-03 | R4 | 中国科学技术大学 / NTU | 自动整理 |
+| [Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models](https://arxiv.org/abs/2612.06518) | 2026-12-03 | R7 | 待核验 | 分类需复核 |
+| [Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints](https://arxiv.org/abs/2612.06487) | 2026-12-03 | R7, R9, R11 | 待核验 | 分类需复核 |
+| [$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2612.06431) | 2026-12-03 | R8, R4 | 待核验 | 自动整理 |
+| [Isaac 0.5: Percepts Scale Control](https://arxiv.org/abs/2612.07098) | 2026-12-03 | R7, R1 | 待核验 | 自动整理 |
 | [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/) | 2026-12-02 | R8, R7, R10 | 待核验 | 分类需复核 |
 | [WAMderer: Spatially Grounded World-Action Model for Coherent Traversals](https://arxiv.org/abs/2612.04359) | 2026-12-02 | R4, R7 | KAIST AI NAVER LABS | 自动整理 |
 | [SomaWAM: Learning How the Body Meets the World](https://arxiv.org/abs/2612.04358) | 2026-12-02 | R8, R4, R11 | 北京大学 | 自动整理 |
