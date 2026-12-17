@@ -1,5 +1,31 @@
 | 名称 | 日期 | 路线 | 机构 | 状态 |
 |---|---|---|---|---|
+| [Cardea: Learning How Much Robot Policies Should Rely on Imagination](https://arxiv.org/abs/2612.27229) | 2026-12-16 | R4 | University of Massachusetts Amherst | 分类需复核 |
+| [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](https://arxiv.org/abs/2612.27226) | 2026-12-16 | R11, R4 | 复旦大学 / Toyota Research Institute | 分类需复核 |
+| [You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models](https://arxiv.org/abs/2612.27170) | 2026-12-16 | R4 | UCSD | 自动整理 |
+| [HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction](https://arxiv.org/abs/2612.27022) | 2026-12-16 | R4 | 待核验 | 自动整理 |
+| [WAIM: Scaling Cross-Embodiment Manipulation with World Action Image Models](https://arxiv.org/abs/2612.26898) | 2026-12-16 | R4, R2 | 北京大学 / 中科院自动化所 / 中科院计算所 / National University of Defense Technology Wuhan University | 自动整理 |
+| [GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation](https://arxiv.org/abs/2612.26856) | 2026-12-16 | R6 | 待核验 | 自动整理 |
+| [Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation](https://arxiv.org/abs/2612.26742) | 2026-12-16 |  | Sun Yat-sen University | 分类需复核 |
+| [Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation](https://arxiv.org/abs/2612.26675) | 2026-12-16 | R2, R6 | 北京大学 / 香港中文大学 / 香港大学 | 分类需复核 |
+| [CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models](https://arxiv.org/abs/2612.26488) | 2026-12-16 | R4 | 北京大学 / 中科院自动化所 / 中科院计算所 / National University of Defense Technology / Defense Innovation Institute, Academy of Military Sciences / Wuhan University / Shenzhen University | 自动整理 |
+| [Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies](https://arxiv.org/abs/2612.26459) | 2026-12-16 |  | 清华大学 / 复旦大学 | 分类需复核 |
+| [Hearing the Vehicle's Shadow: Vehicle-Related Transfer Functions for Acoustic Digital Twins](https://arxiv.org/abs/2612.26433) | 2026-12-16 | R7 | 待核验 | 分类需复核 |
+| [Correct Me (Not): Effect of Robot Motion Predictability on Human Corrections](https://arxiv.org/abs/2612.26165) | 2026-12-16 |  | 待核验 | 分类需复核 |
+| [asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger](https://arxiv.org/abs/2612.26141) | 2026-12-16 | R9, R7 | 香港大学 / 1 Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, United Arab Emirates / 3 Southern University of Science and Technology, Shenzhen, China | 分类需复核 |
+| [Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114) | 2026-12-16 | R7, R8 | NVIDIA | 自动整理 |
+| [Extending Behavior Foundation Models for Interaction-Aware Humanoid Control](https://arxiv.org/abs/2612.26057) | 2026-12-16 | R8, R7 | 上海人工智能实验室 / 上海交通大学 / 中国科学技术大学 / 香港中文大学 / 香港大学 | 自动整理 |
+| [LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation](https://arxiv.org/abs/2612.26008) | 2026-12-16 | R4, R10, R2, R7 | 待核验 | 自动整理 |
+| [EffectVLA: Grounding Action Representations through Effect Prediction](https://arxiv.org/abs/2612.25986) | 2026-12-16 | R2, R9 | 清华大学 | 分类需复核 |
+| [DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation](https://arxiv.org/abs/2612.25982) | 2026-12-16 | R9, R7, R6 | NTU | 自动整理 |
+| [SeamPrune: One Visual-Token Pruner for Any Driving VLA](https://arxiv.org/abs/2612.25979) | 2026-12-16 |  | 电子科技大学 | 分类需复核 |
+| [Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing](https://arxiv.org/abs/2612.25949) | 2026-12-16 | R2 | Seoul National University / Sungkyunkwan University | 分类需复核 |
+| [LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving](https://arxiv.org/abs/2612.25945) | 2026-12-16 | R11 | Physical Intelligence | 分类需复核 |
+| [Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs](https://arxiv.org/abs/2612.25825) | 2026-12-16 |  | The University of Tokyo | 分类需复核 |
+| [Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++](https://arxiv.org/abs/2612.25782) | 2026-12-16 |  | 上海交通大学 | 分类需复核 |
+| [Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](https://arxiv.org/abs/2612.25745) | 2026-12-16 | R7, R6, R9 | 北京大学 / 字节跳动 / University of California, Berkeley | 分类需复核 |
+| [ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation](https://arxiv.org/abs/2612.25728) | 2026-12-16 | R2, R6 | 上海人工智能实验室 / 浙江大学 / 香港中文大学 / 香港大学 | 自动整理 |
+| [World-Model-Based System Identification and Adaptive Humanoid Control](https://arxiv.org/abs/2612.25700) | 2026-12-16 | R8, R6, R7 | Foundation Future Industries, Inc. | 自动整理 |
 | [Grounding Dexterous World Action Models in Physical Representations](https://arxiv.org/abs/2612.24998) | 2026-12-15 | R4, R9, R7 | 上海人工智能实验室 | 自动整理 |
 | [Hierarchical Policy Learning for Dexterous Manipulation: Status and Future](https://arxiv.org/abs/2612.24999) | 2026-12-15 | R3, R9, R8, R4, R6 | 上海人工智能实验室 / 上海交通大学 / 复旦大学 / 中科院自动化所 / 中科院计算所 / 香港大学 | 自动整理 |
 | [HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling](https://arxiv.org/abs/2612.24933) | 2026-12-15 | R4, R9 | 待核验 | 自动整理 |
@@ -35,6 +61,8 @@
 | [Super Visual Mimic: Learning Perceptive Humanoid Control in Hours](https://arxiv.org/abs/2612.23596) | 2026-12-15 | R8, R4 | MIT / Yale University, New Haven, CT, USA / University of California San Diego, La Jolla, CA, USA | 自动整理 |
 | [A Few Minutes of Robot Motion Make Location Words Usable for a VLA](https://arxiv.org/abs/2612.23524) | 2026-12-15 | R11 | 待核验 | 分类需复核 |
 | [GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance](https://arxiv.org/abs/2612.23479) | 2026-12-15 | R7, R11, R6 | 1 University of Arkansas, Fayetteville, USA 2 University of Liverpool, UK 3 University of Houston, USA | 自动整理 |
+| [LaDrive: End-to-End Driving Can Be Simpler Than You Think with World-Action Models](https://arxiv.org/abs/2612.25437) | 2026-12-15 | R4 | Archimedes, Athena Research Center, Greece / valeo.ai / National Technical University of Athens / University of Crete / IACM-Forth | 自动整理 |
+| [EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations](https://arxiv.org/abs/2612.25410) | 2026-12-15 | R8, R7, R4 | 上海人工智能实验室 / 清华大学 / 上海交通大学 / 浙江大学 / 复旦大学 / 中国科学技术大学 | 自动整理 |
 | [SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](https://arxiv.org/abs/2612.22962) | 2026-12-14 | R8, R6, R4 | 待核验 | 自动整理 |
 | [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959) | 2026-12-14 |  | 待核验 | 分类需复核 |
 | [Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954) | 2026-12-14 | R3 | 待核验 | 自动整理 |
