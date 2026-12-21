@@ -1666,7 +1666,7 @@
 | [UniW(A)M: A Unified Mixture-of-Experts Framework for World and World-Action Models](https://arxiv.org/abs/2610.18697) | 2026-10-13 | R4, R2 | 清华大学 / Zhongguancun Academy / East China Normal University / Manifold AI | 自动整理 |
 | [LoopWAM: Closed-Loop Generalist Policy Improvement from Deployment Rollouts](https://arxiv.org/abs/2610.18873) | 2026-10-13 | R4 | 清华大学 | 自动整理 |
 | [DexMimic: A Generalist Dexterous Hand-Object Tracking Policy via Value-Guided Reset Allocation](https://arxiv.org/abs/2610.19089) | 2026-10-13 | R9, R11 | NUS | 自动整理 |
-| [Interaction Latents as Actions for Contact-Rich Manipulation](https://arxiv.org/abs/2610.18855) | 2026-10-13 | R2, R4, R9 | 待核验 | 分类需复核 |
+| [Interaction Latents as Actions for Contact-Rich Manipulation](https://arxiv.org/abs/2610.18855) | 2026-10-13 | R2, R4, R9 | 复旦大学 / 中科院自动化所 / 中科院计算所 / 中国科学院大学 / NUS | 分类需复核 |
 | [Data-Free Continual Learning for World Action Model with Rectified Generative Replay](https://arxiv.org/abs/2610.18038) | 2026-10-13 | R4 | 上海交通大学 / 复旦大学 / 电子科技大学 | 自动整理 |
 | [PACER: Process-Aware VLA Policy Learning from Human Corrections for Robotic Disassembly](https://arxiv.org/abs/2610.19248) | 2026-10-13 | R11 | Georgia Tech / Texas A&M University / University of California, Riverside | 分类需复核 |
 | [End-to-End Vision-Language-Action Policies for Autonomous Lunar Rover Docking](https://arxiv.org/abs/2610.19224) | 2026-10-13 | R7, R10 | Stanford | 分类需复核 |
