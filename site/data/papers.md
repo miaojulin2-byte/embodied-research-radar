@@ -387,7 +387,7 @@
 | [UniWAVE: Unifying World as Video for Embodied Intelligence](https://arxiv.org/abs/2612.11656) | 2026-12-07 | R4 | 香港科技大学 | 自动整理 |
 | [SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation](https://arxiv.org/abs/2612.11628) | 2026-12-07 | R2, R7, R11 | 上海人工智能实验室 / 上海交通大学 / 浙江大学 / 复旦大学 / 香港科技大学 / Southeast University | 分类需复核 |
 | [AnyContrast: Representing Anything with General-Purpose Contrastive Supervision](https://arxiv.org/abs/2612.11604) | 2026-12-07 | R4 | University of Central Florida / AI at Meta | 分类需复核 |
-| [GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation](https://arxiv.org/abs/2612.11564) | 2026-12-07 | R10, R5, R7 | 待核验 | 自动整理 |
+| [GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation](https://arxiv.org/abs/2612.11564) | 2026-12-07 | R10, R5, R7 | University of Maryland, College Park | 自动整理 |
 | [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://arxiv.org/abs/2612.11498) | 2026-12-07 | R8, R7, R9, R11, R4 | NTU / University of Trento / Sharpa / Singapore’s Embodied AI Centre | 自动整理 |
 | [From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics](https://arxiv.org/abs/2612.11385) | 2026-12-07 | R1 | 待核验 | 分类需复核 |
 | [Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking](https://arxiv.org/abs/2612.11224) | 2026-12-07 | R4, R11 | 中科院自动化所 / 中科院计算所 | 自动整理 |
