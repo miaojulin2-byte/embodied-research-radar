@@ -396,7 +396,7 @@
 | [PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning](https://arxiv.org/abs/2612.14455) | 2026-12-09 | R7 | 待核验 | 分类需复核 |
 | [Dynamics-Supervised Continuous Action Learning](https://arxiv.org/abs/2612.14443) | 2026-12-09 | R4, R7 | 上海人工智能实验室 / 上海交通大学 / 浙江大学 / 中国科学技术大学 / 香港中文大学 / 香港科技大学 / 香港大学 | 分类需复核 |
 | [NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics](https://arxiv.org/abs/2612.14423) | 2026-12-09 | R7, R8, R9, R11 | 1 University of California, Davis / 2 University of Illinois Urbana-Champaign | 自动整理 |
-| [Large Language Models Can Edit Robot Policies in Weight Space](https://arxiv.org/abs/2612.14417) | 2026-12-09 | R3 | 待核验 | 自动整理 |
+| [Large Language Models Can Edit Robot Policies in Weight Space](https://arxiv.org/abs/2612.14417) | 2026-12-09 | R3 | 1 POSTECH 2 Seoul National University of Science and Technology | 自动整理 |
 | [Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers](https://arxiv.org/abs/2612.14407) | 2026-12-09 | R1, R2, R11 | NVIDIA | 分类需复核 |
 | [Loom: Leveraging In-situ Smart Speakers for Scalable Neural Floorplan Inference](https://arxiv.org/abs/2612.14390) | 2026-12-09 | R7 | 香港大学 | 分类需复核 |
 | [RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies](https://arxiv.org/abs/2612.14388) | 2026-12-09 |  | NTU | 分类需复核 |
