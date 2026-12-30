@@ -1,25 +1,25 @@
 | 名称 | 日期 | 路线 | 机构 | 状态 |
 |---|---|---|---|---|
-| [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093) | 2026-12-29 | R7, R4, R11 | 待核验 | 分类需复核 |
+| [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093) | 2026-12-29 | R7, R4, R11 | Toyota Research Institute / Columbia | 分类需复核 |
 | [Unlocking reliable dexterous manipulation from real-world online learning through a soft hand](https://arxiv.org/abs/2612.47051) | 2026-12-29 | R9, R6 | 上海交通大学 / 复旦大学 / 香港大学 / Shanghai Innovation Institute, Shanghai, China. | 自动整理 |
 | [ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling](https://arxiv.org/abs/2612.46953) | 2026-12-29 | R4, R2 | 待核验 | 自动整理 |
-| [When and How to Apply Visual Instructions for Vision-Language-Action Models](https://arxiv.org/abs/2612.46896) | 2026-12-29 | R7 | 待核验 | 分类需复核 |
+| [When and How to Apply Visual Instructions for Vision-Language-Action Models](https://arxiv.org/abs/2612.46896) | 2026-12-29 | R7 | Nomagic / University of Warsaw / Mila - Quebec AI Institute | 分类需复核 |
 | [InstantWAM: Instant World Action Model via Asymmetric One-Step Decoding](https://arxiv.org/abs/2612.46840) | 2026-12-29 | R4 | 浙江大学 / 香港中文大学 / 香港大学 | 自动整理 |
 | [Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations](https://arxiv.org/abs/2612.46774) | 2026-12-29 | R2, R6 | 清华大学 / 浙江大学 / NTU / College of Engineering, Huazhong Agricultural University, Wuhan 430070, China | 自动整理 |
-| [RegICL: In-Context Robot Learning with Region-Level Retrieval](https://arxiv.org/abs/2612.46574) | 2026-12-29 |  | 待核验 | 分类需复核 |
-| [CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling](https://arxiv.org/abs/2612.46540) | 2026-12-29 |  | 待核验 | 分类需复核 |
-| [DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding](https://arxiv.org/abs/2612.46521) | 2026-12-29 | R7 | 待核验 | 分类需复核 |
-| [When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models](https://arxiv.org/abs/2612.46477) | 2026-12-29 |  | 待核验 | 分类需复核 |
-| [Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning](https://arxiv.org/abs/2612.46278) | 2026-12-29 | R7 | 待核验 | 分类需复核 |
-| [Deixis: Following Counterfactual Robot Instructions through Two Points](https://arxiv.org/abs/2612.46275) | 2026-12-29 |  | 待核验 | 分类需复核 |
-| [Code-Guided Policy Learning](https://arxiv.org/abs/2612.46251) | 2026-12-29 | R7 | 待核验 | 分类需复核 |
-| [AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving](https://arxiv.org/abs/2612.46243) | 2026-12-29 | R6 | 待核验 | 分类需复核 |
+| [RegICL: In-Context Robot Learning with Region-Level Retrieval](https://arxiv.org/abs/2612.46574) | 2026-12-29 |  | University College London 2 The University of Manchester 3 University of Liverpool | 分类需复核 |
+| [CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling](https://arxiv.org/abs/2612.46540) | 2026-12-29 |  | NTU | 分类需复核 |
+| [DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding](https://arxiv.org/abs/2612.46521) | 2026-12-29 | R7 | Case Western Reserve University | 分类需复核 |
+| [When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models](https://arxiv.org/abs/2612.46477) | 2026-12-29 |  | 上海交通大学 / 中科院自动化所 / 中科院计算所 / Li Auto Inc., China | 分类需复核 |
+| [Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning](https://arxiv.org/abs/2612.46278) | 2026-12-29 | R7 | KAIST / Config | 分类需复核 |
+| [Deixis: Following Counterfactual Robot Instructions through Two Points](https://arxiv.org/abs/2612.46275) | 2026-12-29 |  | 清华大学 / 北京大学 / 中科院自动化所 / 中科院计算所 / 腾讯 / Beijing University of Posts and Telecommunications | 分类需复核 |
+| [Code-Guided Policy Learning](https://arxiv.org/abs/2612.46251) | 2026-12-29 | R7 | 香港大学 | 分类需复核 |
+| [AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving](https://arxiv.org/abs/2612.46243) | 2026-12-29 | R6 | School of Transportation Science and Engineering, Beihang University / State Key Laboratory of Intelligent Transportation System / School of Remote Sensing and Information Engineering, Wuhan University | 分类需复核 |
 | [Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement](https://arxiv.org/abs/2612.46234) | 2026-12-29 | R6, R7 | CMU | 自动整理 |
 | [ED-WAM: Execution-Aware Adaptive Denoising for World Action Models](https://arxiv.org/abs/2612.46225) | 2026-12-29 | R4 | 上海交通大学 / 哈尔滨工业大学 | 自动整理 |
-| [BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications](https://arxiv.org/abs/2612.46224) | 2026-12-29 | R4, R5, R7 | 待核验 | 分类需复核 |
+| [BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications](https://arxiv.org/abs/2612.46224) | 2026-12-29 | R4, R5, R7 | BAAI | 分类需复核 |
 | [V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming](https://arxiv.org/abs/2612.46069) | 2026-12-29 | R9 | Huazhong University of Science and Technology | 自动整理 |
 | [TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation](https://arxiv.org/abs/2612.46047) | 2026-12-29 | R9 | 上海交通大学 / 复旦大学 | 自动整理 |
-| [Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning](https://arxiv.org/abs/2612.46019) | 2026-12-29 |  | 待核验 | 分类需复核 |
+| [Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning](https://arxiv.org/abs/2612.46019) | 2026-12-29 |  | Department of Electrical and Computer Engineering, Northeastern University, Seattle, WA, USA {li.xinle, du.jing2, x.li1}@northeastern.edu | 分类需复核 |
 | [Patch2Fly: Aligning Visual Tokens with Action Space for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.46016) | 2026-12-29 | R10 | 待核验 | 自动整理 |
 | [Accelerating World Action Models at Test Time via Parallel Sampling](https://arxiv.org/abs/2612.46000) | 2026-12-29 | R4 | 清华大学 / Stanford / NUS / NTU / University of Illinois Urbana-Champaign / University of Pennsylvania | 自动整理 |
 | [From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models](https://arxiv.org/abs/2612.45950) | 2026-12-29 | R4 | 待核验 | 自动整理 |
@@ -48,9 +48,9 @@
 | [EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid](https://arxiv.org/abs/2612.44148) | 2026-12-28 | R9, R8 | 中科院自动化所 / 中科院计算所 | 自动整理 |
 | [BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence](https://arxiv.org/abs/2612.44088) | 2026-12-28 | R8, R7, R11 | Stanford | 自动整理 |
 | [EmoLo: Emotion-Inspired Expressive Locomotion via Single-Policy Reinforcement Learning on Low-Cost Bipedal Robots](https://arxiv.org/abs/2612.45594) | 2026-12-28 | R6, R7 | 待核验 | 自动整理 |
-| [An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study](https://arxiv.org/abs/2612.45486) | 2026-12-28 | R7 | 待核验 | 分类需复核 |
-| [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377) | 2026-12-28 | R4 | 待核验 | 分类需复核 |
-| [Failure-Driven Flywheel](https://arxiv.org/abs/2612.46009) | 2026-12-28 | R7, R4 | 待核验 | 分类需复核 |
+| [An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study](https://arxiv.org/abs/2612.45486) | 2026-12-28 | R7 | Chair of Robotics and Systems Intelligence, Technical University Munich (TUM), Munich, Germany. / Munich Institute of Robotics and Machine Intelligence, TUM, Munich, Germany. / Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), Abu Dhabi, United Arab Emirates. | 分类需复核 |
+| [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377) | 2026-12-28 | R4 | Michigan State University Cisco § IBM Research | 分类需复核 |
+| [Failure-Driven Flywheel](https://arxiv.org/abs/2612.46009) | 2026-12-28 | R7, R4 | 上海交通大学 | 分类需复核 |
 | [Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents](https://arxiv.org/abs/2612.44020) | 2026-12-27 | R7 | School of Engineering The University of Edinburgh Edinburgh, UK | 自动整理 |
 | [REGAIN: Understanding Failure Handling in Robot Foundation Models](https://arxiv.org/abs/2612.43849) | 2026-12-27 | R7 | 清华大学 / 北京大学 | 分类需复核 |
 | [PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps](https://arxiv.org/abs/2612.43639) | 2026-12-27 |  | KAIST AI / Holiday Robotics | 分类需复核 |
