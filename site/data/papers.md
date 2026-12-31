@@ -10,9 +10,9 @@
 | [ActMirror: Agentic Real2Sim Reconstruction from Monocular Manipulation Videos](https://arxiv.org/abs/2612.48047) | 2026-12-30 |  | 待核验 | 分类需复核 |
 | [Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://arxiv.org/abs/2612.47935) | 2026-12-30 | R3, R4 | 北京大学 / 上海交通大学 | 自动整理 |
 | [RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](https://arxiv.org/abs/2612.47917) | 2026-12-30 | R3, R10, R6 | Department of AI Machinery, Research Institute of AI Robotics / Korea Institute of Machinery and Materials (KIMM), Daejeon, Republic of Korea | 自动整理 |
-| [BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces](https://arxiv.org/abs/2612.47872) | 2026-12-30 |  | 待核验 | 分类需复核 |
+| [BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces](https://arxiv.org/abs/2612.47872) | 2026-12-30 |  | 上海交通大学 / 香港科技大学 / Xiamen University | 分类需复核 |
 | [A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot](https://arxiv.org/abs/2612.47760) | 2026-12-30 | R7 | 待核验 | 分类需复核 |
-| [Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$](https://arxiv.org/abs/2612.47722) | 2026-12-30 |  | 待核验 | 分类需复核 |
+| [Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$](https://arxiv.org/abs/2612.47722) | 2026-12-30 |  | 香港科技大学 / 1 Gray Scrubs AI / 3 Lahore University of Management Sciences | 分类需复核 |
 | [TideWAM: A Lightweight World-Action Model with Dynamic Memory Routing for Robotic Manipulation](https://arxiv.org/abs/2612.47704) | 2026-12-30 | R4, R11 | 上海交通大学 / 复旦大学 / Zhiwei Yang is also with Shanghai Innovation Institute, Shanghai, China | 自动整理 |
 | [Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.47654) | 2026-12-30 | R8, R2, R4, R9 | Dobot | 自动整理 |
 | [Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching](https://arxiv.org/abs/2612.47505) | 2026-12-30 | R2 | University of California, San Diego | 自动整理 |
@@ -44,7 +44,7 @@
 | [LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining](https://arxiv.org/abs/2612.45830) | 2026-12-29 | R2, R7 | 待核验 | 自动整理 |
 | [Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO](https://arxiv.org/abs/2612.47436) | 2026-12-29 | R4 | NUS | 自动整理 |
 | [Photorealism Is Overrated: Cheap 2.5D Synthesis Matches Path-Traced Rendering for SKU Recognition from Thumbnails](https://arxiv.org/abs/2612.47361) | 2026-12-29 | R7, R11 | Snap2Insight | 分类需复核 |
-| [What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation](https://arxiv.org/abs/2612.47340) | 2026-12-29 | R11 | 待核验 | 分类需复核 |
+| [What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation](https://arxiv.org/abs/2612.47340) | 2026-12-29 | R11 | 上海交通大学 / 腾讯 / Futian Laboratory, Shenzhen, China | 分类需复核 |
 | [S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control](https://arxiv.org/abs/2612.45130) | 2026-12-28 |  | 香港科技大学 | 分类需复核 |
 | [AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control](https://arxiv.org/abs/2612.45040) | 2026-12-28 | R2, R3, R7 | 待核验 | 自动整理 |
 | [Learning Which Experiences to Reuse in World Action Models](https://arxiv.org/abs/2612.45018) | 2026-12-28 | R4 | 清华大学 / ETH Zurich | 自动整理 |
