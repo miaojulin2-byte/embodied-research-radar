@@ -1,5 +1,28 @@
 | 名称 | 日期 | 路线 | 机构 | 状态 |
 |---|---|---|---|---|
+| [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](https://arxiv.org/abs/2612.51192) | 2026-12-31 | R4, R6, R7 | Stanford / University of Pennsylvania Princeton University Amazon FAR | 自动整理 |
+| [It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers](https://arxiv.org/abs/2612.51119) | 2026-12-31 | R7 | 中科院自动化所 / 中科院计算所 | 分类需复核 |
+| [Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms](https://arxiv.org/abs/2612.51061) | 2026-12-31 | R4, R8 | University of Toronto | 自动整理 |
+| [Where Do World Action Models Read Language? Instructions Reach the Action Through Video Tokens](https://arxiv.org/abs/2612.51037) | 2026-12-31 | R4 | Google DeepMind / Stanford / CMU / Princeton University / University of California, Berkeley / Harvard University / MIT / Florida International University / University of Georgia / Northeastern University / EmbodyX Inc | 自动整理 |
+| [CFG-DAgger: Learning from Corrections, Steering Away from Mistakes](https://arxiv.org/abs/2612.51021) | 2026-12-31 | R7 | Meituan | 分类需复核 |
+| [PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies](https://arxiv.org/abs/2612.50734) | 2026-12-31 | R4, R6, R2 | 清华大学 | 自动整理 |
+| [LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees](https://arxiv.org/abs/2612.50728) | 2026-12-31 |  | 待核验 | 分类需复核 |
+| [StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies](https://arxiv.org/abs/2612.50662) | 2026-12-31 | R7 | 待核验 | 分类需复核 |
+| [Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes](https://arxiv.org/abs/2612.50598) | 2026-12-31 | R2 | 待核验 | 分类需复核 |
+| [SnakeVLA: A Vision-Language-Action Model for Snake Robots](https://arxiv.org/abs/2612.50583) | 2026-12-31 | R7, R8, R10 | 清华大学 / Yongdong Wang, Yuya Shimizu, Tetsushi Kamegawa, Yuichiro Toda and Takayuki Matsuno are with Okayama University, Okayama 700-8530, Japan / Yongdong Wang, Yusheng Wang, Jiaxu Wu, Hajime Asama and Atsushi Yamashita are with The University of Tokyo, Tokyo 113-8656, Japan / Hajime Asama is with Waseda University, Tokyo 162-0041, Japan | 分类需复核 |
+| [FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift](https://arxiv.org/abs/2612.50536) | 2026-12-31 | R2 | 待核验 | 自动整理 |
+| [L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation](https://arxiv.org/abs/2612.50474) | 2026-12-31 | R4 | 待核验 | 自动整理 |
+| [ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies](https://arxiv.org/abs/2612.50263) | 2026-12-31 | R8 | 哈尔滨工业大学 / 香港科技大学 | 分类需复核 |
+| [EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers](https://arxiv.org/abs/2612.50194) | 2026-12-31 | R8, R6, R7 | 待核验 | 自动整理 |
+| [DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation](https://arxiv.org/abs/2612.50100) | 2026-12-31 | R9 | 待核验 | 自动整理 |
+| [ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation](https://arxiv.org/abs/2612.50045) | 2026-12-31 | R3 | 哈尔滨工业大学 | 分类需复核 |
+| [MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera](https://arxiv.org/abs/2612.49995) | 2026-12-31 |  | NVIDIA / NUS | 分类需复核 |
+| [KineBridge-WAM: Bridging 3D Scene Geometry with Robot Actions via Kinematic 3D Velocity for Occlusion-Robust World Action Models](https://arxiv.org/abs/2612.49933) | 2026-12-31 | R4, R2 | 上海交通大学 / 浙江大学 | 自动整理 |
+| [From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies](https://arxiv.org/abs/2612.49918) | 2026-12-31 | R2 | 北京大学 / 浙江大学 | 分类需复核 |
+| [Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving](https://arxiv.org/abs/2612.49912) | 2026-12-31 | R11, R7 | University of California, Merced | 分类需复核 |
+| [RoGE: Benchmarking Robot Adaptation in a Changing World](https://arxiv.org/abs/2612.49708) | 2026-12-31 | R11, R4 | University of Surrey / Imperial College London / University of York | 分类需复核 |
+| [A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision](https://arxiv.org/abs/2612.49644) | 2026-12-31 |  | 待核验 | 分类需复核 |
+| [DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation](https://arxiv.org/abs/2612.49599) | 2026-12-31 | R9, R6, R7 | The University of Sydney Project website | 自动整理 |
 | [ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation](https://arxiv.org/abs/2612.48670) | 2026-12-30 | R3, R7 | 华为 | 自动整理 |
 | [When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models](https://arxiv.org/abs/2612.48454) | 2026-12-30 | R4, R7 | Tongji University / Sichuan University | 分类需复核 |
 | [DS-TFCNet: style-invariant temporal reasoning under domain shift](https://arxiv.org/abs/2612.48380) | 2026-12-30 | R7, R11 | 待核验 | 分类需复核 |
@@ -16,6 +39,10 @@
 | [TideWAM: A Lightweight World-Action Model with Dynamic Memory Routing for Robotic Manipulation](https://arxiv.org/abs/2612.47704) | 2026-12-30 | R4, R11 | 上海交通大学 / 复旦大学 / Zhiwei Yang is also with Shanghai Innovation Institute, Shanghai, China | 自动整理 |
 | [Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.47654) | 2026-12-30 | R8, R2, R4, R9 | Dobot | 自动整理 |
 | [Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching](https://arxiv.org/abs/2612.47505) | 2026-12-30 | R2 | University of California, San Diego | 自动整理 |
+| [Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control](https://arxiv.org/abs/2612.49425) | 2026-12-30 | R10 | 待核验 | 分类需复核 |
+| [OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control](https://arxiv.org/abs/2612.49308) | 2026-12-30 | R4, R9, R7 | 待核验 | 自动整理 |
+| [Ora: Real-Time, Long-Context Robot Intelligence](https://arxiv.org/abs/2612.49210) | 2026-12-30 | R2, R5, R6, R9 | Berkeley / CMU | 自动整理 |
+| [PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation](https://arxiv.org/abs/2612.49205) | 2026-12-30 | R2 | University of Bologna / Southeast University | 自动整理 |
 | [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093) | 2026-12-29 | R7, R4, R11 | Toyota Research Institute / Columbia | 分类需复核 |
 | [Unlocking reliable dexterous manipulation from real-world online learning through a soft hand](https://arxiv.org/abs/2612.47051) | 2026-12-29 | R9, R6 | 上海交通大学 / 复旦大学 / 香港大学 / Shanghai Innovation Institute, Shanghai, China. | 自动整理 |
 | [ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling](https://arxiv.org/abs/2612.46953) | 2026-12-29 | R4, R2 | 待核验 | 自动整理 |
@@ -58,7 +85,7 @@
 | [Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.44425) | 2026-12-28 | R8, R4, R11 | 待核验 | 自动整理 |
 | [ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference](https://arxiv.org/abs/2612.44403) | 2026-12-28 | R2, R7 | 上海交通大学 / 哈尔滨工业大学 | 分类需复核 |
 | [Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence](https://arxiv.org/abs/2612.44398) | 2026-12-28 | R4, R7, R11 | 待核验 | 自动整理 |
-| [XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation](https://arxiv.org/abs/2612.44350) | 2026-12-28 | R8, R6, R7 | 智元 AgiBot / 上海交通大学 / NTU | 自动整理 |
+| [XMan-VLA: Training and Execution Recipes for Everyday Humanoid Manipulation](https://arxiv.org/abs/2612.44350) | 2026-12-28 | R8, R6, R7 | 智元 AgiBot | 自动整理 |
 | [DM1-Flash: Towards Dexterous Intelligence](https://arxiv.org/abs/2612.44337) | 2026-12-28 | R9, R8, R10 | 待核验 | 自动整理 |
 | [Depth-Only Adaptation of a Pretrained Vision-Language-Action Model via Paired RGB-Depth Images](https://arxiv.org/abs/2612.44319) | 2026-12-28 | R7 | Manufacturing AI Research Center, Korea Institute of Industrial Technology (KITECH), Incheon 21999, Republic of Korea. / Department of Intelligent Robotics, Sungkyunkwan University, Suwon, Republic of Korea. / Department of Artificial Intelligence Convergence, Hanyang University, Seoul, Republic of Korea. / HYU-KITECH Joint Department, Graduate School, Hanyang University, Seoul, Republic of Korea. | 分类需复核 |
 | [Paidex: Dense Interaction Caption is All You Need](https://arxiv.org/abs/2612.44304) | 2026-12-28 | R2, R6, R9 | 待核验 | 自动整理 |
@@ -95,6 +122,7 @@
 | [ThinkBackVLA: Reason What Broke, Return to the Familiar for Retraining-Free Adaptation to Compound Mid-Task Changes](https://arxiv.org/abs/2612.42533) | 2026-12-26 |  | National University, San Diego, CA, USA | 分类需复核 |
 | [Narua-0: An Agentic-Native Model for Embodied Navigation](https://arxiv.org/abs/2612.42510) | 2026-12-26 | R10, R7 | 智元 AgiBot / 香港中文大学 / 香港大学 / EvoVerse Lab at Shenzhen Research Institute of Big Data | 自动整理 |
 | [RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation](https://arxiv.org/abs/2612.42508) | 2026-12-26 | R7 | Northwestern University | 分类需复核 |
+| [Masonry Dojo: Benchmarking Precision Robotic Manipulation Using Chalk Lines as Spatial References](https://arxiv.org/abs/2612.42551) | 2026-12-26 | R11, R2 | Department of Civil and Environmental Engineering, Yonsei University, Seoul, Republic of Korea | 分类需复核 |
 | [Code2World2Action: Code-Guided World Action Models](https://arxiv.org/abs/2612.42338) | 2026-12-25 | R4 | 待核验 | 自动整理 |
 | [DexHarness: Harness Learning for Dexterous Manipulation](https://arxiv.org/abs/2612.42300) | 2026-12-25 | R9, R7 | KRAFTON AI / Yonsei University / KAIST / Ludo Robotics | 自动整理 |
 | [Data-Efficient Sim-to-Real Transfer for Multi-Agent Trajectory Generation in Professional Soccer](https://arxiv.org/abs/2612.42244) | 2026-12-25 | R7, R1 | National Institute of Informatics, 2-1-2 Hitotsubashi, Chiyoda-ku, Tokyo 101-8430, Japan / Department of Information Engineering, Kanazawa Gakuin University, 10 Sue-machi, Kanazawa, Ishikawa 920-1392, Japan / Department of Data Science, Rissho University, 1700 Magechi, Kumagaya, Saitama 360-0194, Japan | 自动整理 |
