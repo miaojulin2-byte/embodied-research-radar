@@ -772,7 +772,7 @@
 | [Praxis-1: From Video Pretraining to Robot Control](https://arxiv.org/abs/2612.04352) | 2026-12-02 | R4, R2, R7 | 待核验 | 自动整理 |
 | [Fast and Adaptive Visual Memory for Video and World Models](https://arxiv.org/abs/2612.04174) | 2026-12-02 | R4, R11 | NVIDIA / Stanford | 自动整理 |
 | [DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale](https://arxiv.org/abs/2612.04162) | 2026-12-02 | R6, R7 | NVIDIA | 分类需复核 |
-| [Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action](https://arxiv.org/abs/2612.04141) | 2026-12-02 | R4 | Texas A&M University | 自动整理 |
+| [Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action](https://arxiv.org/abs/2612.04141) | 2026-12-02 | R4 | [6pt] Texas A&M University | 自动整理 |
 | [SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.04110) | 2026-12-02 | R10, R4 | 上海人工智能实验室 / 上海交通大学 / Beihang University Northwestern Polytechnical University | 自动整理 |
 | [PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation](https://arxiv.org/abs/2612.04051) | 2026-12-02 |  | MVP Lab, Imperial College London King’s College London | 分类需复核 |
 | [Feed the Hungriest Robot First, but Not All at Once: De-synchronising Uploads for Robot Fleets Sharing Wi-Fi and an Edge GPU](https://arxiv.org/abs/2612.03963) | 2026-12-02 | R7 | Nanning Normal University, Nanning, Guangxi, China | 分类需复核 |
