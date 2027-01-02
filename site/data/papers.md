@@ -752,7 +752,7 @@
 | [Agentic Policies: A Tutorial](https://arxiv.org/abs/2612.06301) | 2026-12-03 |  | 待核验 | 分类需复核 |
 | [SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning](https://arxiv.org/abs/2612.06289) | 2026-12-03 | R7 | Maven Robotics / University of Southern California | 分类需复核 |
 | [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) | 2026-12-03 | R7 | NVIDIA / Berkeley | 分类需复核 |
-| [WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning](https://arxiv.org/abs/2612.06185) | 2026-12-03 | R4 | 上海交通大学 / 复旦大学 / Horizon Robotics | 自动整理 |
+| [WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning](https://arxiv.org/abs/2612.06185) | 2026-12-03 | R4 | 上海交通大学 / 复旦大学 | 自动整理 |
 | [Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models](https://arxiv.org/abs/2612.06153) | 2026-12-03 | R4, R2, R7 | 复旦大学 / NUS / NTU | 自动整理 |
 | [S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models](https://arxiv.org/abs/2612.06133) | 2026-12-03 | R2 | 清华大学 / 中国科学技术大学 / 香港大学 | 分类需复核 |
 | [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://arxiv.org/abs/2612.06090) | 2026-12-03 | R1, R2, R5, R9 | 上海人工智能实验室 / Physical Intelligence | 自动整理 |
